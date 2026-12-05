@@ -1,7 +1,7 @@
 # Coherence Protocol
 
 This repository preserves the original public AOAPI reference implementation and demo. Its commit history reflects updates to that reference implementation. Active development of Coherence Labs’ enterprise execution authorization software takes place in private repositories.
-This repository contains the public AOAPI reference implementation and demo. Coherence Labs develops its enterprise execution authorization software in private repositories.
+Coherence Labs develops its enterprise execution authorization software in private repositories.
 
 Coherence Protocol is an infrastructure company focused on **execution admissibility for agentic systems**.
 

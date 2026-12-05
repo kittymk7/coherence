@@ -1,5 +1,7 @@
 # Coherence Protocol
 
+This repository contains the public AOAPI reference implementation and demo. Coherence Labs develops its enterprise execution authorization software in private repositories.
+
 Coherence Protocol is an infrastructure company focused on **execution admissibility for agentic systems**.
 
 As AI systems move from reasoning to action, the failure mode is no longer “incorrect output” but **irreversible execution** — legal filings, financial operations, regulated workflows, and other real-world state changes where probabilistic success is unacceptable.
